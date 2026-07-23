@@ -1,0 +1,269 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    padding-top: 80px;
+    background-color: #C0855250 !important;
+}
+
+.nav {
+    min-height: 40px;
+    height: auto;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background-color: #D9CFC790 !important;
+}
+
+.navlogo {
+    color: #E5890A !important;
+    font-weight: 900;
+    font-size: 25px !important;
+}
+
+.navIcons {
+    color: #321313;
+    font-size: 20px;
+}
+
+.navLabels {
+    color: #321313 !important;
+    font-size: 20px !important;
+}
+
+.navLabels:hover {
+    color: #9D5C0D !important;
+}
+
+.navIcons:hover {
+    color: #9D5C0D;
+}
+
+.linkColor {
+    color: black !important;
+}
+
+.add-img {
+    height: 70vh;
+    background-size: cover;
+    width: 100%;
+}
+
+.service {
+    height: 80px;
+    background-color: #C0855240;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.icon {
+    font-size: 30px;
+    color: #6D4C41;
+}
+
+.sertext {
+    font-size: 20px;
+    font-weight: 700;
+    color: #6D4C41;
+}
+
+.product {
+    padding: 40px 20px;
+}
+
+.proDetails {
+    min-height: 520px;
+    height: auto;
+    border-radius: 35px;
+    background-color: #EFE9E3;
+    padding: 10px;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    border: none;
+    overflow: hidden;
+}
+
+.proDetails:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.proImg {
+    height: 300px;
+    overflow: hidden;
+}
+
+.proPic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.proContent {
+    height: 40%;
+}
+
+.seller {
+    text-align: center;
+}
+
+.sellerImg {
+    min-height: 500px;
+    background-position: center;
+    background-color: aqua;
+    background-image: url("images/WhatsApp Image 2026-07-16 at 7.12.48 PM (1).jpeg");
+    background-size: cover;
+
+}
+
+#title1 {
+    font-weight: 900;
+    font-size: clamp(2rem, 5vw, 5rem);
+    color: #321313;
+}
+
+p {
+    color: #32131340;
+}
+
+.video1 {
+    max-width: 700px;
+    width: 100%;
+}
+
+.footer,
+.subFooter {
+    background-color: #A98B76;
+}
+
+.footerlogo {
+    color: #814904;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+.footerIcons {
+    color: #814904;
+    font-size: 25px;
+    margin: 10px;
+}
+
+.footerIcons:hover {
+    color: #EFE9E3;
+}
+
+ul {
+    list-style: none;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 2.5;
+    color: #9D5C0D;
+    cursor: pointer;
+}
+
+.tags {
+    font-weight: 700 !important;
+}
+
+.contact {
+    color: #6D4C41;
+    font-size: 20px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.contactSection {
+    min-height: 70vh;
+    height: auto;
+}
+
+.inputHover:hover {
+    border: 2px solid #9D5C0D;
+}
+
+.btnOutline {
+    color: #9D5C0D !important;
+    border: 2px solid #9D5C0D !important;
+    background-color: transparent !important;
+}
+
+.btnOutline:hover {
+    background-color: #9D5C0D !important;
+    color: white !important;
+}
+
+/* about */
+.aboutcard {
+    background-color: #C0855240;
+    padding: 13%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.aboutIcon {
+    font-size: 50px;
+    color: #6D4C41;
+}
+
+#Featured {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #6D4C41;
+    font-family: cursive;
+}
+
+@media (max-width:768px) {
+    .add-img {
+        height: 250px;
+    }
+
+    .proImg {
+        height: 300px;
+    }
+
+    #title1 {
+        font-size: 3rem;
+        text-align: center;
+    }
+
+    .sellerInfo {
+        text-align: center;
+    }
+
+    .sellerImg {
+        height: 500px;
+    }
+
+    .video1 {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:900px) and (orientation:landscape) {
+
+    .add-img {
+        height: 300px;
+    }
+
+    .proDetails {
+        min-height: 430px;
+    }
+
+    .proImg {
+        height: 300px;
+    }
+
+    .service {
+        height: auto;
+        padding: 15px;
+    }
+
+    .footerlogo {
+        font-size: 30px;
+    }
+}

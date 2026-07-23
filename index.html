@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg nav">
+            <div class="container-fluid">
+                <a class="navbar-brand navlogo" href="#">BAG LUXE</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto ">
+                        <li class="nav-item">
+                            <a class="nav-link active navLabels" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navLabels" aria-current="page" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navLabels" aria-current="page" href="products.html">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navLabels" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="#"><i class="fa-solid fa-magnifying-glass navIcons"></i></a>
+                        <a href="#"><i class="fa-solid fa-heart navIcons"></i></a>
+                        <a href="#"><i class="fa-solid fa-cart-shopping navIcons"></i><span id="cartCount" class="badge bg-danger">0</span></a>
+                        <a href="#"><i class="fa-solid fa-user navIcons"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section>
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/WhatsApp Image 2026-07-14 at 11.06.17 PM.jpeg" class="d-block w-100 add-img"
+                        alt="banner">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/WhatsApp Image 2026-07-16 at 7.12.57 PM.jpeg" class="d-block w-100  add-img"
+                        alt="banner">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/WhatsApp Image 2026-07-16 at 7.12.56 PM.jpeg" class="d-block w-100 add-img"
+                        alt="banner">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="container-fluid">
+            <div class="servicebox row p-4 g-4 mt-4">
+                <div class="col-12 col-sm-6 col-md-3">
+                    <div class="service p-3">
+                        <div class="serLogo mx-3"><i class="fa-solid fa-cart-arrow-down icon"></i></div>
+                        <div class="sertext">Free Shipping</div>
+                    </div>
+                </div>
+
+                <div class=" col-12 col-sm-6 col-md-3 ">
+                    <div class="service p-3">
+                        <div class="serLogo mx-3"><i class="fa-solid fa-wallet icon"></i></div>
+                        <div class="sertext">Secure Payment</div>
+                    </div>
+                </div>
+
+                <div class=" col-12 col-sm-6 col-md-3 ">
+                    <div class="service p-3">
+                        <div class="serLogo mx-3"><i class="fa-solid fa-right-left icon"></i></div>
+                        <div class="sertext">Easy Return</div>
+                    </div>
+                </div>
+
+                <div class=" col-12 col-sm-6 col-md-3">
+                    <div class="service p-3">
+                        <div class="serLogo mx-3"><i class="fa-solid fa-bell icon"></i></div>
+                        <div class="sertext">24/7 Support</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="product py-5 px-3">
+            <div class="container-fluid">
+                <div class="proInfo row g-4">
+                    <!-- Product 1 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="579">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-14 at 11.06.18 PM.jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹579</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4" data-name="Crossbody Bags" data-price="650">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-16 at 7.12.50 PM.jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹650</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="999">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-14 at 11.06.18 PM (1).jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹999</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="789">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-16 at 7.12.52 PM.jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹789</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="proInfo row g-4 mt-3">
+                    <!-- Product 1 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="599">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-16 at 7.12.49 PM.jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹599</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4" data-name="Crossbody Bags" data-price="699">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-16 at 7.12.48 PM (2).jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹699</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="899">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-16 at 7.12.51 PM.jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹899</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="proDetails p-4"  data-name="Crossbody Bags" data-price="799">
+                            <div class="proImg">
+                                <img src="images/WhatsApp Image 2026-07-14 at 11.06.18 PM (3).jpeg" class="proPic"
+                                    alt="Product">
+                            </div>
+
+                            <div class="proContent text-center mt-4">
+                                <h5 class="proName">Crossbody Bags</h5>
+                                <p class="proSubinfo">Premium Leather Bags</p>
+                                <h6 class="proPrice">₹799</h6>
+                                <button type="button" class="btn btn-warning cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container-fluid">
+            <div class="seller p-5">
+                <div class="row g-4 p-3">
+                    <div class="col-12 col-sm-6 col-md-4 sellerImg "></div>
+                    <div class="col-12 col-sm-6 col-md-8 sellerInfo ">
+                        <h1 id="title1">FREEDOM OF STYLE FOR YOUR LIFE</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic nostrum enim ullam odit vitae
+                            impedit aspernatur provident! Itaque fuga aut officiis eligendi, in sint ut tenetur cum
+                            dolores
+                            omnis! Vero!
+                            Delectus architecto veniam dolorum laudantium molestias odio, sed consequatur, pariatur
+                            provident aspernatur inventore doloremque culpa vitae totam itaque esse quasi sunt vero
+                            perspiciatis tempora a obcaecati! Commodi molestias ratione maxime!</p>
+                        <video src="images/0umxvq.mp4" class="object-fit-contain video1" autoplay loop muted></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container-fluid">
+            <div class="footer row g-4 p-2">
+                <div class="footerLogo col-12 col-sm-6 col-md-3 text-center">
+                    <p class="footerlogo mt-5">BAG LUXE</p>
+                    <i class="fa-brands fa-square-instagram footerIcons"></i>
+                    <i class="fa-brands fa-facebook footerIcons"></i>
+                    <i class="fa-brands fa-square-x-twitter footerIcons"></i>
+                </div>
+                <div class="col-12 col-sm-6 col-md-3">
+                    <ul>
+                        <li>
+                            <h5 class="tags">Company</h5>
+                        </li>
+                        <li>About Us</li>
+                        <li>Our Story</li>
+                        <li>Careers</li>
+                        <li>Blog</li>
+                    </ul>
+                </div>
+                <div class=" col-12 col-sm-6 col-md-3 ">
+                    <ul>
+                        <li>
+                            <h5 class="tags">Shop</h5>
+                        </li>
+                        <li>Handbags</li>
+                        <li>Tote Bags</li>
+                        <li>Crossbody Bags</li>
+                        <li>Wallets</li>
+                    </ul>
+                </div>
+                <div class=" col-12 col-sm-6 col-md-3 ">
+                    <ul>
+                        <li>
+                            <h5 class="tags">Customer Care</h5>
+                        </li>
+                        <li>FAQs</li>
+                        <li>Shipping</li>
+                        <li>Returns</li>
+                        <li>Track Order</li>
+                    </ul>
+                </div>
+                <hr>
+            </div>
+        </div>
+        <div class="subFooter">
+            <div class="container-fluid text-center pb-2">
+               <p style="color: #9D5C0D;">Copyright &copy; 2026 BagLuxe | Powered by bagLuxe</p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
